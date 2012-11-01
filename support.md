@@ -1,2 +1,4 @@
-# Issues - use github issues
-# IRC - #pybit on irc.oftc.net
+
+IRC - #pybit on irc.oftc.net
+
+Issues - use github
