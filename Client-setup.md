@@ -20,9 +20,6 @@ Edit `/etc/pybit/client/client.conf` for this specific buildd client.
 1. Specify the idstring for this client
 1. Specify the **native** architecture of this client. (cross-build support is pending [#4](https://github.com/nicholasdavidson/pybit/issues/4))
 1. Specify if lvm is in use
-1. Specify the **role** (for each suite, there should normally be only one master)
- 1. the **master** role allows this client to build `Architecture: all` packages and `Architecture: any`
- 1. the **slave** role confines the client to binary-only builds of `Architecture: any` packages.
 1. Specify if the client should run in simulation mode which prints the commands it would run instead of executing the commands.
 1. Specify a user-writable location for the VCS to write the source, for the .dsc to be generated and for the buildlogs to be written.
 1. Specify the location of your pybit-web RESTful API. (not needed for the initial tests)
