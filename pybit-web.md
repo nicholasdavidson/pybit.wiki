@@ -29,3 +29,23 @@ In /db, there are schema.sql and populate.sql, which will create and populate a 
 ## Running the software
 
 The connection string, hostname, etc.... are stored in /configs/*. You must configure these appropriately. Then simply start the server first, then the client. The client will pick up any suitable queued jobs when it comes up.
+
+### Packaging requirements
+    * rabbitmq-server http://packages.qa.debian.org/r/rabbitmq-server.html
+          o http://www.rabbitmq.com/
+    * python-amqplib http://packages.qa.debian.org/p/python-amqplib.html
+          o http://code.google.com/p/py-amqplib/
+    * python-debian http://packages.qa.debian.org/p/python-debian.html
+    * python-jsonpickle http://packages.qa.debian.org/j/jsonpickle.html
+    * python-bottle http://packages.qa.debian.org/p/python-bottle.html
+          o http://bottlepy.org/
+    * python-psycopg2 http://packages.qa.debian.org/p/psycopg2.html
+    * python-requests http://packages.qa.debian.org/p/python-requests.html
+
+### Useful links:
+http://www.rabbitmq.com/tutorials/tutorial-one-python.html - A RabbitMQ tutorial using Python.
+http://jsonpickle.github.com/
+http://initd.org/psycopg/
+http://www.rabbitmq.com/
+http://bottlepy.org/docs/stable/index.html
+http://docs.python-requests.org/en/latest/
