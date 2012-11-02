@@ -3,11 +3,12 @@
 
 Build the pybit Debian packages (see debian/README.source) and upload pybit-client and pybit-common packages to the prospective client. Install the two packages (use `apt-get -f install` to fix dependencies, if necessary).
 ## Configure the build tools
+### Tools to be configured per client:
 
-Tools to be configured per client:
 * sbuild/schroot
 * dput
 
-Tools to be configured per setup:
+### Tools to be configured per setup:
+
 * repository management, e.g. reprepro.
 
