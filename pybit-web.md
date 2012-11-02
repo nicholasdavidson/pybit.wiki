@@ -43,9 +43,9 @@ The connection string, hostname, etc.... are stored in /configs/*. You must conf
     * python-requests http://packages.qa.debian.org/p/python-requests.html
 
 ### Useful links:
-http://www.rabbitmq.com/tutorials/tutorial-one-python.html - A RabbitMQ tutorial using Python.
-http://jsonpickle.github.com/
-http://initd.org/psycopg/
-http://www.rabbitmq.com/
-http://bottlepy.org/docs/stable/index.html
-http://docs.python-requests.org/en/latest/
+    * http://www.rabbitmq.com/tutorials/tutorial-one-python.html - A RabbitMQ tutorial using Python.
+    * http://jsonpickle.github.com/
+    * http://initd.org/psycopg/
+    * http://www.rabbitmq.com/
+    * http://bottlepy.org/docs/stable/index.html
+    * http://docs.python-requests.org/en/latest/
