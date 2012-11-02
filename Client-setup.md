@@ -9,7 +9,7 @@ Build the pybit Debian packages (see debian/README.source) and upload pybit-clie
 * dput
 * pybit-client
 
-There is a test script (which needs some more work, #7) which can be used alongside a test schroot to run through the buildd commands and then do the upload. (What happens to that upload is dependent on the next step, it just sits in an `incoming` directory initially.)
+There is a test script (which needs some more work, #7](https://github.com/nicholasdavidson/pybit/issues/7)) which can be used alongside a test schroot to run through the buildd commands and then do the upload. (What happens to that upload is dependent on the next step, it just sits in an `incoming` directory initially.)
 
 ### Tools to be configured per setup:
 
