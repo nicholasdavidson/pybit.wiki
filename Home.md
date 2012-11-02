@@ -1,7 +1,7 @@
 Welcome to the pybit wiki!
 
-[Client Setup](https://github.com/nicholasdavidson/pybit/wiki/About-pyBit)
-[Client Setup](https://github.com/nicholasdavidson/pybit/wiki/Client-setup)
+* [About Pybit](https://github.com/nicholasdavidson/pybit/wiki/About-pyBit)
+* [Client Setup](https://github.com/nicholasdavidson/pybit/wiki/Client-setup)
 
 For support:
 
