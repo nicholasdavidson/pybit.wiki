@@ -7,8 +7,9 @@ Build the pybit Debian packages (see debian/README.source) and upload pybit-clie
 
 * sbuild/schroot
 * dput
+* pybit-client
 
 ### Tools to be configured per setup:
 
 * repository management, e.g. reprepro.
-
+* pybit-web
