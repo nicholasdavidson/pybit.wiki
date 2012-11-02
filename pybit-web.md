@@ -13,11 +13,7 @@ Likewise, the client only speaks to the controller using the queue, queue and th
 We aim to be flexible enough to build any combination of package type (i.e. DEB, RPM) for any arch, for any system (even, say .MSI installers for MS Windows). Currently however, we are mostly concerned with building ARM and i386 packages Debian GNU/Linux 'Squeeze', and above, as this is what we develop on/for internally.
 
 ## Data Exchange
-We use a well known interchange format (JSON, with the JSONPickle library). For example, a job will serialise to something like:
-
-{"py/object": "pybit.models.Job","id": 2,"packageinstance": {"py/object": "pybit.models.PackageInstance","package": {"py/object": "pybit.models.Package","version": "0.4.42","id": 1,"name": "logicalmodel"},"format": {"py/object": "pybit.models.Format","id": 1,"name": "deb"},"master": false,"suite": {"py/object": "pybit.models.Suite","id": 2,"name": "development"},"distribution": {"py/object": "pybit.models.Dist","id": 1,"name": "Debian"},"arch": {"py/object": "pybit.models.Arch","id": 1,"name": "armel"},"id": 3},"buildclient": {"py/object": "pybit.models.BuildD","id": 1,"name": "arm01"}}
-
-We will present a RESTful HTTP based API. i.e. using the GET  verb on http://[server]/job shall return a list of all running build jobs, while http://[server]/job/1 shall return the specific job instance with the ID 1.
+We use a well known interchange format (JSON, with the JSONPickle library). We will present a RESTful HTTP based API. i.e. using the GET  verb on http://[server]/job shall return a list of all running build jobs, while http://[server]/job/1 shall return the specific job instance with the ID 1.
 
 Note that we proxy POST and PUT, and map /[object]/[id]/delete to DELETE. This is as HTML forms, in most browsers can only do GET and POST (JQuery can do more using its AJAX functions).
 
