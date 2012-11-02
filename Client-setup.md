@@ -22,7 +22,8 @@ Edit `/etc/pybit/client/client.conf` for this specific buildd client.
 1. Specify the **role** (for each suite, there should normally be only one master)
  1. the **master** role allows this client to build `Architecture: all` packages and `Architecture: any`
  1. the **slave** role confines the client to binary-only builds of `Architecture: any` packages.
-
+1. Specify the location of your pybit-web RESTful API. (not needed for the initial tests)
+1. Specify any dput options, e.g. -U to not generate .upload files.
 
 
 ### Tools to be configured per setup:
