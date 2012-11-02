@@ -13,6 +13,18 @@ There is a test script (which needs some more work, [#7](https://github.com/nich
 
 Set up schroot to have a build chroot suitable for your test package and configure schroot to use the name specified to the buildd-test (by default: `pybit`). Check with `$ schroot -l`
 
+Set up dput by editing `/etc/pybit/client/dput.cf` to provide a usable upload configuration.
+
+Edit `/etc/pybit/client/client.conf` for this specific buildd client.
+
+1. Specify the idstring for this client
+1. Specify the **native** architecture of this client. (cross-build support is pending [#4](https://github.com/nicholasdavidson/pybit/issues/4))
+1. Specify the **role** (for each suite, there should normally be only one master)
+ 1. the **master** role allows this client to build `Architecture: all` packages and `Architecture: any`
+ 1. the **slave** role confines the client to binary-only builds of `Architecture: any` packages.
+
+
+
 ### Tools to be configured per setup:
 
 * repository management, e.g. reprepro.
