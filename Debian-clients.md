@@ -5,21 +5,21 @@ Current packages use debconf to ask about specific strings and set some Debian-b
 
 debconf asks the user for details of:
 
-1. The clientid string for this client (must not be empty)
-1. The location of the rabbitMQ server to receive build messages (can be omitted if not configured at this point but needs to be specified in `/etc/pybit/client/client.conf` and the client restarted).
-1. The codename of the location to upload the built packages (must not be empty)
+* The clientid string for this client (must not be empty)
+* The location of the rabbitMQ server to receive build messages (can be omitted if not configured at this point but needs to be specified in `/etc/pybit/client/client.conf` and the client restarted).
+* The codename of the location to upload the built packages (must not be empty)
 
 The maintainer scripts calculate default values for:
 
-1. The native architecture of this client (`dpkg-architecture -qDEB_BUILD_ARCH`)
-1. The distribution in use. (`dpkg-vendor --query vendor`)
+* The native architecture of this client (`dpkg-architecture -qDEB_BUILD_ARCH`)
+* The distribution in use. (`dpkg-vendor --query vendor`)
 
 debconf also has some low priority questions, accessible using `dpkg-reconfigure pybit-client` to set:
 
-1. Whether lvm snapshots are in use.
-1. Whether to change the default buildd location of `/home/buildd/pybit`
+* Whether lvm snapshots are in use.
+* Whether to change the default buildd location of `/home/buildd/pybit`
 
-Finally, there are also configuration settings in `/etc/pybit/client/client.conf` which provide more options. (Changes to this file will update the debconf values if `dpkg-reconfigure pybit-client` is run.)
+Finally, there are also configuration settings in `/etc/pybit/client/client.conf` which provide more options. (Changes to this file will update the corresponding debconf values when `dpkg-reconfigure pybit-client` is run.)
 
 ```json
 {
