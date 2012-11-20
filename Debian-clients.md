@@ -45,14 +45,4 @@ Finally, there are also configuration settings in `/etc/pybit/client/client.conf
 **dput** - options passed down to ```dput``` - see dput (1). The default is to stop dput writing .upload files.
 
 ## Configure the build tools
-### Tools to be configured per client:
-
-* sbuild/schroot
-* dput
-
-There is a test script (which needs some more work, [#7](https://github.com/nicholasdavidson/pybit/issues/7)) which can be used alongside a test schroot to run through the buildd commands and then do the upload. (What happens to that upload is dependent on the next step, it just sits in an `incoming` directory initially.)
-
-Set up schroot to have a build chroot suitable for your test package and configure schroot to use the name specified to the buildd-test (by default: `pybit`). Check with `$ schroot -l`
-
-Set up dput by editing `/etc/pybit/client/dput.cf` to provide a usable upload configuration.
-
+[Configuring sbuild and dput](Debian-sbuild-configuration)
