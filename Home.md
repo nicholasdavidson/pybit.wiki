@@ -1,7 +1,10 @@
 Welcome to the pybit wiki!
 
 * [About Pybit](https://github.com/nicholasdavidson/pybit/wiki/About-pyBit)
+* [Building Pybit](https://github.com/nicholasdavidson/pybit/wiki/Building-pybit)
 * [Client Setup](https://github.com/nicholasdavidson/pybit/wiki/Client-setup)
+* [Debian Client Setup](https://github.com/nicholasdavidson/pybit/wiki/Debian-clients)
+* [Debian Sbuild Configuration ](https://github.com/nicholasdavidson/pybit/wiki/Debian-sbuild-configuration)
 * [RabbitMQ Admin](https://github.com/nicholasdavidson/pybit/wiki/RabbitMQ-Admin)
 * [Server Setup](https://github.com/nicholasdavidson/pybit/wiki/Server-Setup)
 
