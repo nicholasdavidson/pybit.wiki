@@ -1,0 +1,14 @@
+# Create the schroot configuration and chroots
+
+The detailed process of creating chroots suitable for `schroot` is covered in the `sbuild` documentation and amounts to using a tool like `debootstrap` to create a Debian build environment in a subdirectory (which may or may not be also the mountpoint of an LVM snapshot) and then configuring that chroot to have the relevant apt sources and pre-installed packages (e.g. **build-essential** and **dpkg-dev**).
+## Naming the chroots
+
+The pybit client will expect to be able to use a chroot (or an alias for a chroot) which matches the **suite** specified in the build request. If using version control hooks, this suite is likely to come from the Distribution field of the output of `dpkg-parsechangelog`. Ensure that any client has a suitable chroot listed in the output of `schroot -l`.
+## Testing chroots
+
+There is a test script (`/usr/share/pybitclient/buildd-test.py` see #7) which can be used alongside a test schroot to run through the buildd commands and then do the upload. (What happens to that upload is dependent on the next step, it just sits in an incoming directory initially.)
+## Configuring the upload handler, dput
+
+Set up dput by editing `/etc/pybit/client/dput.cf` to provide a usable upload configuration. The format of this file is the same as `~/.dput.cf` and is passed to dput using the `-c` option internally.
+
+
