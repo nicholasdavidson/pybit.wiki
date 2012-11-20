@@ -5,9 +5,9 @@ Current packages use debconf to ask about specific strings and set some Debian-b
 
 debconf asks the user for details of:
 
-1. The clientid string for this client
-1. The location of the rabbitMQ server to receive build messages
-1. The codename of the location to upload the built packages
+1. The clientid string for this client (must not be empty)
+1. The location of the rabbitMQ server to receive build messages (can be omitted if not configured at this point but needs to be specified in `/etc/pybit/client/client.conf` and the client restarted).
+1. The codename of the location to upload the built packages (must not be empty)
 
 The maintainer scripts calculate default values for:
 
@@ -21,6 +21,28 @@ debconf also has some low priority questions, accessible using `dpkg-reconfigure
 
 Finally, there are also configuration settings in `/etc/pybit/client/client.conf` which provide more options. (Changes to this file will update the debconf values if `dpkg-reconfigure pybit-client` is run.)
 
+```json
+{
+ "pkg_format": "deb",
+ "port": "5672",
+ "userid": "guest",
+ "password": "guest",
+ "vhost": "/",
+ "dput": "-U",
+}
+```
+
+**pkg_format** - used by each build client to screen out unsupported binary formats, e.g. Debian clients will check for _deb_ and RPM clients would check for _rpm_.
+
+**port** - If your RabbitMQ server is configured to use a non-standard port, specify that here.
+
+**userid** - If the RabbitMQ server uses authentication, specify the username here.
+
+**password** - If the RabbitMQ server uses authentication, specify the password here.
+
+**vhost** - If the RabbitMQ server uses a specific VHost, specify that here.
+
+**dput** - options passed down to ```dput``` - see dput (1). The default is to stop dput writing .upload files.
 
 ## Configure the build tools
 ### Tools to be configured per client:
