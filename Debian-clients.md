@@ -29,8 +29,11 @@ Finally, there are also configuration settings in `/etc/pybit/client/client.conf
  "password": "guest",
  "vhost": "/",
  "dput": "-U",
+ "debconf": true
 }
 ```
+
+The configuration file is in _JSON_ format and debconf adds the last line via the maintainer script.
 
 **pkg_format** - used by each build client to screen out unsupported binary formats, e.g. Debian clients will check for _deb_ and RPM clients would check for _rpm_.
 
