@@ -15,6 +15,7 @@ Edit `/etc/pybit/client/client.conf` for this specific buildd client.
 1. Specify the location of your pybit-web RESTful API. (not needed for the initial tests)
 1. Specify any dput options, e.g. -U to not generate .upload files.
 
+The location of the machine providing the webAPI and controller queues is specified within each build request message and is not configured by the client.
 
 ### Tools to be configured per setup:
 
