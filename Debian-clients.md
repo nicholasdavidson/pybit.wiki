@@ -19,7 +19,7 @@ debconf also has some low priority questions, accessible using `dpkg-reconfigure
 1. Whether lvm snapshots are in use.
 1. Whether to change the default buildd location of `/home/buildd/pybit`
 
-Finally, there are also configuration settings in `/etc/pybit/client/client.conf` which provide more options. (Changes to this file will update the debconf values if `dpkg-reconfigure pybit-client` is run.
+Finally, there are also configuration settings in `/etc/pybit/client/client.conf` which provide more options. (Changes to this file will update the debconf values if `dpkg-reconfigure pybit-client` is run.)
 
 
 ## Configure the build tools
