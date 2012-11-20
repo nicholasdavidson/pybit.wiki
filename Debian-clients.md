@@ -5,14 +5,14 @@ Current packages use debconf to ask about specific strings and set some Debian-b
 
 debconf asks the user for details of:
 
-* The clientid string for this client (must not be empty)
-* The location of the rabbitMQ server to receive build messages (can be omitted if not configured at this point but needs to be specified in `/etc/pybit/client/client.conf` and the client restarted).
-* The codename of the location to upload the built packages (must not be empty)
+* The clientid string for this client (must not be empty and needs to be unique for each client using any one RabbitMQ server).
+* The location of the rabbitMQ server to receive build messages (can be omitted if not configured at this point but needs to be specified in `/etc/pybit/client/client.conf` and the client restarted or no builds will be started).
+* The codename of the location to upload the built packages (must not be empty as the default for dput is typically to upload to ftp-master.debian.org). 
 
 The maintainer scripts calculate default values for:
 
-* The native architecture of this client (`dpkg-architecture -qDEB_BUILD_ARCH`)
-* The distribution in use. (`dpkg-vendor --query vendor`)
+* The native architecture of this client (`dpkg-architecture -qDEB_BUILD_ARCH`) **e.g. i386**
+* The distribution in use. (`dpkg-vendor --query vendor`) **e.g. Debian**
 
 debconf also has some low priority questions, accessible using `dpkg-reconfigure pybit-client` to set:
 
