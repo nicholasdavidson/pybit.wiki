@@ -3,11 +3,24 @@ Build the pybit Debian packages (see debian/README.source) and upload pybit-clie
 
 Current packages use debconf to ask about specific strings and set some Debian-based defaults.
 
-debconf handles the configuration of:
+debconf asks the user for details of:
+
 1. The clientid string for this client
-1. The native architecture of this client
 1. The location of the rabbitMQ server to receive build messages
 1. The codename of the location to upload the built packages
+
+The maintainer scripts calculate default values for:
+
+1. The native architecture of this client (`dpkg-architecture -qDEB_BUILD_ARCH`)
+1. The distribution in use. (`dpkg-vendor --query vendor`)
+
+debconf also has some low priority questions, accessible using `dpkg-reconfigure pybit-client` to set:
+
+1. Whether lvm snapshots are in use.
+1. Whether to change the default buildd location of `/home/buildd/pybit`
+
+Finally, there are also configuration settings in `/etc/pybit/client/client.conf` which provide more options. (Changes to this file will update the debconf values if `dpkg-reconfigure pybit-client` is run.
+
 
 ## Configure the build tools
 ### Tools to be configured per client:
