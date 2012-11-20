@@ -1,8 +1,9 @@
 # Setting up a pybit client
 [Debian clients](Debian-clients)
 
-## Configure the build tools
-### Tools to be configured per client:
+If your package installation has not created `/etc/pybit/client/client.conf`, stop the client, copy it from `/usr/share/pybitclient/client.conf` and restart the client after editing.
+
+## Configure pybit-client itself
 
 Edit `/etc/pybit/client/client.conf` for this specific buildd client.
 
