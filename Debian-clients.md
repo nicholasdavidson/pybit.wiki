@@ -52,8 +52,10 @@ The configuration file is in _JSON_ format and debconf adds the last line via th
 ## Running the client
 
 `pybit-client` runs as a single-instance daemon by default. The standard daemon control interface is supported:
-`invoke-rc.d pybit-client stop
+<pre>
+invoke-rc.d pybit-client stop
 invoke-rc.d pybit-client start
 update-rc.d pybit-client disable
-update-rc.d pybit-client enable`
+update-rc.d pybit-client enable
+</pre>
 
