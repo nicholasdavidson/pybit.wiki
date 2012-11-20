@@ -16,7 +16,7 @@ The maintainer scripts calculate default values for:
 
 debconf also has some low priority questions, accessible using `dpkg-reconfigure pybit-client` to set:
 
-* Whether lvm snapshots are in use.
+* Whether lvm snapshots are in use (default is **true**).
 * Whether to change the default buildd location of `/home/buildd/pybit`
 
 Finally, there are also configuration settings in `/etc/pybit/client/client.conf` which provide more options. (Changes to this file will update the corresponding debconf values when `dpkg-reconfigure pybit-client` is run.)
