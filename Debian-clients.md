@@ -49,3 +49,11 @@ The configuration file is in _JSON_ format and debconf adds the last line via th
 
 ## Configure the build tools
 [Configuring sbuild and dput](Debian-sbuild-configuration)
+## Running the client
+
+`pybit-client` runs as a single-instance daemon by default. The standard daemon control interface is supported:
+`invoke-rc.d pybit-client stop
+invoke-rc.d pybit-client start
+update-rc.d pybit-client disable
+update-rc.d pybit-client enable`
+
