@@ -17,4 +17,8 @@ There is a test script (`/usr/share/pybitclient/buildd-test.py` see #7) which ca
 
 Set up dput by editing `/etc/pybit/client/dput.cf` to provide a usable upload configuration. The format of this file is the same as `~/.dput.cf` and is passed to dput using the `-c` option internally.
 
+## Enabling the builds
+pybit clients are configured in dry_run mode initially. The final stage of setting up a particular client is then to edit `/etc/pybit/client/client.conf` to change dry_run to false:
+```json
+ "dry_run": false,
 
