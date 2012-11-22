@@ -1,6 +1,6 @@
 # Create the schroot configuration and chroots
 
-The detailed process of creating chroots suitable for `schroot` is covered in the `sbuild` documentation and amounts to using a tool like `debootstrap` to create a Debian build environment in a subdirectory (which may or may not be also the mountpoint of an LVM snapshot) and then configuring that chroot to have the relevant apt sources and pre-installed packages (e.g. **build-essential** and **dpkg-dev**).
+The detailed process of creating chroots suitable for `schroot` is covered in the `sbuild` documentation and amounts to using a tool like `debootstrap` to create a Debian build environment in a subdirectory (which may or may not be also the mountpoint of an LVM snapshot) and then configuring that chroot to have the relevant apt sources and pre-installed packages (e.g. **build-essential**, **dpkg-dev**, and **fakeroot**).
 ## Install pbuilder inside the chroot
 The pybit debianclient uses `/usr/lib/pbuilder/pbuilder-satisfydepends-classic` for the dependency resolution test, so the pbuilder package needs to be installed inside each build chroot.
 <pre>
