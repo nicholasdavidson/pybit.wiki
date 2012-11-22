@@ -9,7 +9,7 @@ apt-get --no-install-recommends install pbuilder
 
 ## Naming the chroots
 
-The pybit client will expect to be able to use a chroot (or an alias for a chroot) which matches the **suite** specified in the build request. If using version control hooks, this suite is likely to come from the Distribution field of the output of `dpkg-parsechangelog`. Ensure that any client has a suitable chroot listed in the output of `schroot -l`.
+The pybit client will expect to be able to use a chroot (or an alias for a chroot) which matches the **suite** specified in the build request. If using version control hooks, this suite is likely to come from the Distribution field of the output of `dpkg-parsechangelog`. Ensure that any client has a suitable chroot listed in the output of `schroot -l`. The suite should specified in `/etc/pybit/client/client.conf` as this will determine which queues the client will use to receive build requests. Multiple suites / queues are not yet supported.
 ## Testing chroots
 
 There is a test script (`/usr/share/pybitclient/buildd-test.py` see #7) which can be used alongside a test schroot to run through the buildd commands and then do the upload. (What happens to that upload is dependent on the next step, it just sits in an incoming directory initially.)
