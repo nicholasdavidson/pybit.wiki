@@ -7,7 +7,7 @@ Welcome to the pybit wiki!
 * [Debian Sbuild Configuration ](https://github.com/nicholasdavidson/pybit/wiki/Debian-sbuild-configuration)
 * [RabbitMQ Admin](https://github.com/nicholasdavidson/pybit/wiki/RabbitMQ-Admin)
 * [Server Setup](https://github.com/nicholasdavidson/pybit/wiki/Server-Setup)
-* [SVN Hook Setup](https://github.com/nicholasdavidson/pybit/wiki/SVN-Hook-Setup)
+* [SVN Hook Setup](https://github.com/nicholasdavidson/pybit/wiki/SVN-Hook-Setup) and [Watcher Setup] https://github.com/nicholasdavidson/pybit/wiki/Debian-Repository-Watcher
 
 For support:
 
