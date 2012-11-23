@@ -8,7 +8,7 @@ Welcome to the pybit wiki!
 * [RabbitMQ Admin](https://github.com/nicholasdavidson/pybit/wiki/RabbitMQ-Admin)
 * [Server Setup](https://github.com/nicholasdavidson/pybit/wiki/Server-Setup)
 * [SVN Hook Setup](https://github.com/nicholasdavidson/pybit/wiki/SVN-Hook-Setup)
-* [Watcher Setup] https://github.com/nicholasdavidson/pybit/wiki/Debian-Repository-Watcher
+* [Watcher Setup] (https://github.com/nicholasdavidson/pybit/wiki/Debian-Repository-Watcher)
 
 For support:
 
