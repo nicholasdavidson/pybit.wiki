@@ -22,7 +22,7 @@ $ schroot -c squeeze
 user@buildd:~$ mount
 warning: can't open /etc/mtab: No such file or directory
 ```
-This output indicates that nothing is mounted inside the chroot - some packages may fail to build and some pybit operations (like checking the build-dependencies are available) may fail.
+This output indicates that nothing is mounted inside the chroot - some packages may fail to build and some pybit operations (like checking the build-dependencies are available) may fail. If the pybit build directory is in the `/home/` tree, it is only necessary to bind mount the pybit build directory, not the entirety of `/home/`.
 ## Configuring the upload handler, dput
 
 Set up dput by editing `/etc/pybit/client/dput.cf` to provide a usable upload configuration. The format of this file is the same as `~/.dput.cf` and is passed to dput using the `-c` option internally.
