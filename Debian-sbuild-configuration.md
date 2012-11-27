@@ -15,6 +15,14 @@ The pybit client will expect to be able to use a chroot (or an alias for a chroo
 ## Testing chroots
 
 There is a test script (`/usr/share/pybitclient/buildd-test.py` see #7) which can be used alongside a test schroot to run through the buildd commands and then do the upload. (What happens to that upload is dependent on the next step, it just sits in an incoming directory initially.)
+## Bind mounts
+Most sbuild chroots have some form of bind mounting of useful directories into the relevant chroots, created by editing `/etc/fstab` outside the chroots. Certain tasks may fail if the pybit buildroot directory is not visible inside the chroots; other packages may need a usable /dev and or /proc. For example:
+```
+$ schroot -c squeeze
+user@buildd:~$ mount
+warning: can't open /etc/mtab: No such file or directory
+```
+This output indicates that nothing is mounted inside the chroot - some packages may fail to build and some pybit operations (like checking the build-dependencies are available) may fail.
 ## Configuring the upload handler, dput
 
 Set up dput by editing `/etc/pybit/client/dput.cf` to provide a usable upload configuration. The format of this file is the same as `~/.dput.cf` and is passed to dput using the `-c` option internally.
