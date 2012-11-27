@@ -8,7 +8,8 @@ The pybit debianclient uses `/usr/lib/pbuilder/pbuilder-satisfydepends-classic` 
 <pre>
 apt-get --no-install-recommends install pbuilder
 </pre>
-### Note: if a build client cannot use LVM, this pre-build dependency check will be turned off anyway as there is a risk that it may leave build-dependencies installed when using permanent chroots. (See #61). This will mean that pybit may report a package as failing to build on such clients when what actually happened is that the package build-dependencies could not be resolved.
+### chroots not using LVM will not run this check
+If a build client cannot use LVM, this pre-build dependency check will be turned off anyway as there is a risk that it may leave build-dependencies installed when using permanent chroots. (See #61). This will mean that pybit may report a package as failing to build on such clients when what actually happened is that the package build-dependencies could not be resolved.
 
 ## Naming the chroots
 
