@@ -19,6 +19,9 @@ For example
 ```json
 { "suites": ["testing","stable","oldstable"] }
 ```
+## amd64 building i386
+amd64 machines can trivially build i386 packages using a simple chroot and pybit-client can support this simply by editing the host_arch in the `/etc/pybit/client/client.conf` file.
+
 ## Testing chroots
 
 There is a test script (`/usr/share/pybitclient/buildd-test.py` see #7) which can be used alongside a test schroot to run through the buildd commands and then do the upload. (What happens to that upload is dependent on the next step, it just sits in an incoming directory initially.)
