@@ -10,6 +10,7 @@ Welcome to the pybit wiki!
 * [SVN Hook Setup](https://github.com/nicholasdavidson/pybit/wiki/SVN-Hook-Setup)
 * [Watcher Setup] (https://github.com/nicholasdavidson/pybit/wiki/Debian-Repository-Watcher)
 * [How to do releases] (https://github.com/nicholasdavidson/pybit/wiki/How-to-do-releases)
+* [Notable Bugs in released versions] (https://github.com/nicholasdavidson/pybit/wiki/Notable-Bugs-in-released-versions)
 
 For support:
 
