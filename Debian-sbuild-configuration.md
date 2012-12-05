@@ -39,8 +39,9 @@ Set up dput by editing `/etc/pybit/client/dput.cf` to provide a usable upload co
 
 Ensure the daemon can upload:
 ```
-sudo ssh -o IdentityFile=/home/buildd/.ssh/id_rsa buildd@repo.tcl.office
+sudo ssh -o IdentityFile=/home/<USER>/.ssh/id_rsa <USER>@<DESTINATION>
 ```
+Where <USER> is something like buildd and <DESTINATION> something like mirror.domain
 
 ## Enabling the builds
 pybit clients are configured in dry_run mode initially. The final stage of setting up a particular client is then to edit `/etc/pybit/client/client.conf` to change dry_run to false:
