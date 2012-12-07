@@ -11,6 +11,9 @@ apt-get --no-install-recommends install pbuilder
 ### chroots not using LVM will not check build-dependencies separately from the package build.
 If a build client cannot use LVM, this pre-build dependency check will be turned off anyway as there is a risk that it may leave build-dependencies installed when using permanent chroots. (See https://github.com/nicholasdavidson/pybit/issues/61). This will mean that pybit may report a package as failing to build on such clients when what actually happened is that the package build-dependencies could not be resolved.
 
+## Permission checks
+Everything in and beneath the pybit buildd directory (e.g. /home/buildd/pybit) needs to be owned by the buildd user used by sbuild.
+
 ## Naming the chroots
 
 The pybit client will expect to be able to use a chroot (or an alias for a chroot) which matches the **suite** specified in the build request. If using version control hooks, this suite is likely to come from the Distribution field of the output of `dpkg-parsechangelog`. Ensure that any client has a suitable chroot listed in the output of `schroot -l`. The suite should specified in `/etc/pybit/client/client.conf` as this will determine which queues the client will use to receive build requests. Multiple suites are supported by appending multiple suites to suites key in client.conf.
