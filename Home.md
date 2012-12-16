@@ -12,6 +12,8 @@ Welcome to the pybit wiki!
 * [How to do releases] (https://github.com/nicholasdavidson/pybit/wiki/How-to-do-releases)
 * [Notable Bugs in released versions] (https://github.com/nicholasdavidson/pybit/wiki/Notable-Bugs-in-released-versions)
 
+pybit packages are now available in [Debian](http://packages.debian.org/pybit)
+
 For support:
 
 IRC - #pybit on irc.oftc.net irc://irc.oftc.org/pybit
