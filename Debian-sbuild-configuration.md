@@ -11,7 +11,7 @@ apt-get --no-install-recommends install pbuilder
 ### chroots not using LVM will not check build-dependencies separately from the package build.
 If a build client cannot use LVM, this pre-build dependency check will be turned off anyway as there is a risk that it may leave build-dependencies installed when using permanent chroots. (See https://github.com/nicholasdavidson/pybit/issues/61). This will mean that pybit may report a package as failing to build on such clients when what actually happened is that the package build-dependencies could not be resolved.
 ### lvm chroots may need extra setup
-Initial debootstrap setup can provide files which then cause problems the first time that a core package is installed. So, as LVM is a fresh install each time, it is best to fix these problems in the LVM source before trying to do builds. Example packages: netbase (/etc/protocols)
+Initial debootstrap setup can provide files which then cause problems the first time that a core package is installed. So, as LVM is a fresh install each time, it is best to fix these problems in the LVM source before trying to do builds. Example packages: netbase (/etc/protocols). This is particularly likely when using debootstrap from stable to setup LVM chroots for unstable - debootstrap copies certain files from the host system into the new chroot but these files then differ from the ones packaged in unstable.
 
 ## Permission checks
 Everything in and beneath the pybit buildd directory (e.g. /home/buildd/pybit) needs to be owned by the buildd user used by sbuild.
