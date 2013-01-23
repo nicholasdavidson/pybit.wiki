@@ -11,6 +11,7 @@ Welcome to the pybit wiki!
 * [Watcher Setup] (https://github.com/nicholasdavidson/pybit/wiki/Debian-Repository-Watcher)
 * [How to do releases] (https://github.com/nicholasdavidson/pybit/wiki/How-to-do-releases)
 * [Notable Bugs in released versions] (https://github.com/nicholasdavidson/pybit/wiki/Notable-Bugs-in-released-versions)
+* [Blacklisting Packages] (https://github.com/nicholasdavidson/pybit/wiki/Blacklisting-packages)
 
 pybit packages are now available in [Debian](http://packages.debian.org/pybit)
 
