@@ -2,7 +2,17 @@
 
 The detailed process of creating chroots suitable for `schroot` is covered in the `sbuild` documentation and amounts to using a tool like `debootstrap` to create a Debian build environment in a subdirectory (which may or may not be also the mountpoint of an LVM snapshot) and then configuring that chroot to have the relevant apt sources and pre-installed packages (e.g. **build-essential**, **dpkg-dev**, and **fakeroot**).
 
-When setting up new chroots using debootstrap, specify the ```--variant=buildd``` option.
+When setting up new chroots using debootstrap on squeeze or older, specify the ```--variant=buildd``` option. For newer releases of Debian, use the sbuild tools which make using sbuild on those chroots much eaiser. See the sbuild-createchroot manpage for more information on the options, but the basic example for Debian unstable would be:
+> sudo sbuild-createchroot unstable /srv/chroot/unstable http://ftp.uk.debian.org/debian
+
+If this is the first time you've setup ```sbuild```, generate a key.
+> sbuild-update --keygen
+
+Access the chroot with:
+> sudo schroot -u root -c unstable
+
+(Use unstable-source if using LVM - see the schroot manpage.)
+
 ## Install pbuilder inside the chroot
 The pybit debianclient uses `/usr/lib/pbuilder/pbuilder-satisfydepends-classic` for the dependency resolution test, so the pbuilder package needs to be installed inside each build chroot.
 <pre>
@@ -52,4 +62,3 @@ Where <USER> is something like buildd and <DESTINATION> something like mirror.do
 pybit clients are configured in dry_run mode initially. The final stage of setting up a particular client is then to edit `/etc/pybit/client/client.conf` to change dry_run to false:
 ```json
  "dry_run": false,
-
