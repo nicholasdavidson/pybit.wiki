@@ -9,6 +9,8 @@
 * Run the database install scripts - schema.sql and populate.sql
 * Edit configs/web.conf to use the appropriate values in the "db" section.
 
+NOTE: You may need to do CREATE LANGUAGE plpgsql;
+
 ## Configuring the server's options
 * Edit the "web" section of configs/web.conf as required.
 * For production, set "debug" to false, and specify the interface you want to listen on, and a port.
