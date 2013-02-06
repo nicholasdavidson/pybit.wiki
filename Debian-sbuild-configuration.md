@@ -46,6 +46,10 @@ For example
 { "suites": ["development-wheezy","development-squeeze","archive-lenny"] }
 ```
 
+It is an error to specify a build environment without a suite.
+
+If a build request specifies a suite but not a build environment, the build-environment is not used and the schroot aliases will need to determine the default build environment.
+
 ## amd64 building i386
 amd64 machines can trivially build i386 packages using a simple chroot and pybit-client can support this simply by editing the host_arch in the `/etc/pybit/client/client.conf` file.
 
