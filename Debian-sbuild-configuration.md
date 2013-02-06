@@ -28,12 +28,24 @@ Everything in and beneath the pybit buildd directory (e.g. /home/buildd/pybit) n
 
 ## Naming the chroots
 
-The pybit client will expect to be able to use a chroot (or an alias for a chroot) which matches the **suite** specified in the build request. If using version control hooks, this suite is likely to come from the Distribution field of the output of `dpkg-parsechangelog`. Ensure that any client has a suitable chroot listed in the output of `schroot -l`. The suite should specified in `/etc/pybit/client/client.conf` as this will determine which queues the client will use to receive build requests. Multiple suites are supported by appending multiple suites to suites key in client.conf.
+The pybit client will expect to be able to use a chroot (or an alias for a chroot) which matches the **suite** specified in the build request.
+
+If using version control hooks, this suite is likely to come from the Distribution field of the output of `dpkg-parsechangelog`. Ensure that any client has a suitable chroot listed in the output of `schroot -l`. The suite should specified in `/etc/pybit/client/client.conf` as this will determine which queues the client will use to receive build requests. Multiple suites are supported by appending multiple suites to suites key in client.conf.
 
 For example 
 ```json
 { "suites": ["testing","stable","oldstable"] }
 ```
+
+### Using build environments
+
+The pybit build client can also handle a build-environment parameter which forms part of the name of the chroot. The typical use for this is to build packages on top of a defined build suite. e.g. for an internal suite which uses a Debian release to provide the core packages like dpkg-dev, gcc and debhelper. This allows jobs to be requested for the same source code from a non-Debian release against two different Debian releases to be used when the source code needs to be checked against an upcoming release or in preparation for a migration to a new Debian release. Such schroots would already have two apt sources - one for Debian (either a local snapshot or a full mirror) for the compiler and build tools and another for the non-Debian dependencies such as the custom user interface or other code which is expected to run on an installed Debian base. The client then needs to have one chroot for each supported combination. For a non-Debian release called foobar which contains code needing to be built in a Debian Squeeze and a Debian Wheezy environment, this would require two chroots, called foobar-squeeze and foobar-wheezy with the apt sources to match. Equally, the target repository now needs a foobar-squeeze suite and a foobar-wheezy suite so that devices can be switched from one suite to another to test migration paths.
+
+For example 
+```json
+{ "suites": ["development-wheezy","development-squeeze","archive-lenny"] }
+```
+
 ## amd64 building i386
 amd64 machines can trivially build i386 packages using a simple chroot and pybit-client can support this simply by editing the host_arch in the `/etc/pybit/client/client.conf` file.
 
