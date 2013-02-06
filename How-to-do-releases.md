@@ -1,3 +1,6 @@
+To build, see:
+* [Building pybit ](https://github.com/nicholasdavidson/pybit/wiki/Building-pybit)
+
 To release:
 
 * edit version in setup.py
