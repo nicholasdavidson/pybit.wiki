@@ -1,7 +1,7 @@
-To build, see:
+##To build, see:
 * [Building pybit ](https://github.com/nicholasdavidson/pybit/wiki/Building-pybit)
 
-To release:
+##To release:
 
 * edit version in setup.py
 * python setup.py sdist
