@@ -10,5 +10,5 @@ The sdist target is folded into a debian/rules command (to help pybit build itse
     $ fakeroot debian/rules sdist-orig
     $ debuild -uc -us
 
-##You may also want to see:
+###You may also want to see:
 * [How to do releases ](https://github.com/nicholasdavidson/pybit/wiki/How-to-do-releases)
