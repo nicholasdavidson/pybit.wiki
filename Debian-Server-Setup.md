@@ -49,4 +49,12 @@ Automation of client registration is awaiting a secure implementation of the ser
 
 ## Clients
 
+Always restart the web server providing the web frontend when the pybit-web package is upgraded, e.g.:
+<pre>
+sudo apache2ctl restart
+</pre>
+
 Always restart all clients when the server (pybit-web package) is upgraded.
+<pre>
+sudo invoke-rc.d pybit-client restart
+</pre>
