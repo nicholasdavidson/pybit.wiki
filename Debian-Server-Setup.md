@@ -25,7 +25,7 @@ INSERT INTO status(name) VALUES
 	('Done');
 </pre>
 
-These common settings are part of the Debian default installation.
+These common settings are part of the Debian default installation as of pybit >= 0.5.0.
 
 Specific settings will include architectures, suites and the **weight** of a particular architecture for a particular suite which indicates which architecture should take the load of Architecture: all packages and Build-Depends-Indep: target packages.
 
