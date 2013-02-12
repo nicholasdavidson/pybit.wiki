@@ -23,6 +23,11 @@ To build a specific git tag, provide the tag name as the **Revision**. Building 
 
 The URI is the location of the Debian mirror which apt can use to obtain the source package. Currently, this URI has **deb-src** prepended, the suite specified in the package instance is then appended, followed by **main**. Options to use other components are not currently supported.
 
+e.g. if the URI is http://cdn.debian.org/debian and the suite is wheezy, the full line passed to apt would be:
+<pre>
+deb-src http://cdn.debian.org/debian wheezy main
+</pre>
+
 Any entry in the **Revision** is not used (if it is likely too confusing to overload Revision as Component).
 
 
