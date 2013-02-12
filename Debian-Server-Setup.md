@@ -1,8 +1,43 @@
+# dbconfig-common
+
 The Debian packaging of pybit-web uses dbconfig-common to configure the database.
 
 For a local postgres instance, choose the unix socket option and the default ident authentication, then postgres as the database administrative user and www-data as the pybit-web database user. You can use whatever name you prefer for the pybit-web database itself.
 
-Note: Ensure that the **www-data** user is specified or apache will not be granted permission to use the database connection. It's not enough to just set the user to www-data in `/etc/pybit/web/web.conf` - this setting is correct but needs postgres to be configured to allow access to www-data.
+# populating the tables
 
-Also check that the pybit-web database owner is set to www-data and that all the tables in the database have the owner set to www-data. Use `ALTER DATABASE OWNER <name> TO "www-data"` and `ALTER TABLE <name> OWNER to "www-data"` if necessary.
+Each section of the main pybit homepage will need some data entry, matched to the requirements of your toolkit.
 
+
+Example basic SQL:
+<pre>
+INSERT INTO distribution(name) VALUES ('Debian');
+
+INSERT INTO format(name) VALUES ('deb');
+
+INSERT INTO status(name) VALUES
+	('Waiting'),
+	('Blocked'),
+	('Cancelled'),
+	('Building'),
+	('Failed'),
+	('Uploaded'),
+	('Done');
+</pre>
+
+These common settings are part of the Debian default installation.
+
+Specific settings will include architectures, suites and the **weight** of a particular architecture for a particular suite which indicates which architecture should take the load of Architecture: all packages and Build-Depends-Indep: target packages.
+
+The combination of architectures and suites needs to match the available matrix of clients.
+
+## buildboxes
+
+Currently, clients are not able to insert their own identity into the database, only to update their status once created. So this needs to be added. Debconf asks for the name of the client but the string to be added to the database is the name of the private queue which can be identified from:
+<pre>
+# tail /var/log/pybitclient.log
+</pre>
+
+e.g. Creating private command queue with name:build_client_sylvester
+
+The database string should then be build_client_sylvester
