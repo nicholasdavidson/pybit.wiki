@@ -8,7 +8,6 @@ For a local postgres instance, choose the unix socket option and the default ide
 
 Each section of the main pybit homepage will need some data entry, matched to the requirements of your toolkit.
 
-
 Example basic SQL:
 <pre>
 INSERT INTO distribution(name) VALUES ('Debian');
@@ -26,6 +25,8 @@ INSERT INTO status(name) VALUES
 </pre>
 
 These common settings are part of the Debian default installation as of pybit >= 0.5.0.
+
+## Architectures and suites
 
 Specific settings will include architectures, suites and the **weight** of a particular architecture for a particular suite which indicates which architecture should take the load of Architecture: all packages and Build-Depends-Indep: target packages.
 
