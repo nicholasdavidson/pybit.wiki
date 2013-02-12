@@ -41,3 +41,7 @@ Currently, clients are not able to insert their own identity into the database, 
 e.g. Creating private command queue with name:build_client_sylvester
 
 The database string should then be build_client_sylvester
+
+This will change once https://github.com/nicholasdavidson/pybit/issues/127 is fixed.
+
+Automation of client registration is awaiting a secure implementation of the server->client communication.
