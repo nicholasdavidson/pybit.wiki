@@ -53,7 +53,22 @@ The configuration file is in _JSON_ format and debconf adds the last line via th
 ## Configure the repository
 If the repository does not already exist, ensure that reprepro is installed with the relevant incoming directory as specified in the dput config.
 
+The repository needs an incoming rule, so the initial setup of the reprepro repository would require:
+<pre>
+conf/distributions
+conf/incoming
+</pre>
+
+See reprepro (1) for details of these files. To generate the repository, use:
+<pre>
+reprepro export
+reprepro createsymlinks
+</pre>
+
 ## Configure pybit-watcher
+
+e.g. for a repository setup in `/srv/repository` (such that `/srv/repository/conf/distributions` exists) with an incoming directory which is writable by the user specified in the dput config:
+
 ```json
 {
 	"configured" : true,
