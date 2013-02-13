@@ -80,6 +80,11 @@ e.g. for a repository setup in `/srv/repository` (such that `/srv/repository/con
 }
 ```
 
+Once the watcher is configured, restart the daemon:
+<pre>
+sudo invoke-rc.d pybit-watcher restart
+</pre>
+
 ## Running the client
 
 `pybit-client` runs as a single-instance daemon by default. The standard daemon control interface is supported:
