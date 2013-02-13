@@ -49,6 +49,22 @@ The configuration file is in _JSON_ format and debconf adds the last line via th
 
 ## Configure the build tools
 [Configuring sbuild and dput](Debian-sbuild-configuration)
+
+## Configure the repository
+If the repository does not already exist, ensure that reprepro is installed with the relevant incoming directory as specified in the dput config.
+
+## Configure pybit-watcher
+```json
+{
+	"configured" : true,
+	"repobase": "/srv/repository",
+	"path" : "/srv/repository/incoming",
+	"dryrun" : false,
+	"rule" : "incoming_rule_name",
+	"sleeptime": 3
+}
+```
+
 ## Running the client
 
 `pybit-client` runs as a single-instance daemon by default. The standard daemon control interface is supported:
