@@ -18,5 +18,5 @@ pybit packages are now available in [Debian](http://packages.debian.org/pybit)
 
 For support:
 
-IRC - #pybit on irc.oftc.net irc://irc.oftc.org/pybit
+IRC - #pybit on irc.oftc.net irc://irc.oftc.net/pybit
 (Or use github issues)
