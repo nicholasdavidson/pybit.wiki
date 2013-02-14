@@ -14,6 +14,8 @@ Welcome to the pybit wiki!
 * [Notable Bugs in released versions] (https://github.com/nicholasdavidson/pybit/wiki/Notable-Bugs-in-released-versions)
 * [Blacklisting Packages] (https://github.com/nicholasdavidson/pybit/wiki/Blacklisting-packages)
 * [Advanced Build Environments and Suite Arch Combinations] (https://github.com/nicholasdavidson/pybit/wiki/Advanced-Build-Environments-and-Suite-Arch-Combinations)
+* [Data Dictionary] (http://nicholasdavidson.github.com/pybit/documentation/db/index.htm)
+* [ER (Schema) Diagram] (http://nicholasdavidson.github.com/pybit/documentation/db/schema.pdf)
 
 pybit packages are now available in [Debian](http://packages.debian.org/pybit)
 
