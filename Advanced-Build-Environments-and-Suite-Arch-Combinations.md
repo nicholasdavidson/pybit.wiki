@@ -2,7 +2,7 @@ On the Software Suites page, enter the name of a software suite to add it to the
 
 On the Architectures page, enter the name of a package architecture to add it to the database. Examples of such architectures include 'i386'. One example of when you would need to add something to this list, is if a new platform becomes supported.
 
-Also on this page, you can define Suite/Architectures relationships, allowing you to manage the supported build architecture combinations for each suite. For example, you could add mappings for a 'stable' suite to both 'i386' and 'ARM' architectures, but only add a single mapping for the 'i386' architecture on the 'development' suite. You can also add a 'master_weight' value to each Suite/Arch mapping. The mapping with highest 'master_weight' value will determine the 'master' build for that particular 'suite'. 
+Also on this page, you can define Suite/Architectures relationships, allowing you to manage the supported build architecture combinations for each suite. For example, you could add mappings for a 'stable' suite to both 'i386' and 'ARM' architectures, but only add a single mapping for the 'i386' architecture on the 'development' suite. You can also add a 'master_weight' value to each mapping. The mapping with highest 'master_weight' value will determine the 'master' build for that particular 'suite'. 
 
 On the  Build Environments page, enter the name of a build environment to add it to the database. Examples of such environments include 'squeeze' and 'wheezy'.
 
