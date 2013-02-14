@@ -10,4 +10,4 @@ On the  Build Environments page, Enter the name of a build environment, to add i
 
 Also on this page, you can define Environment / Suite Arch Mappings relationships. Choose an existing suitearch to add to the list of supported ones for a particular software suite. This allows you to say i.e "Always build development/i386 on Debian Squeeze".
 
-If you do not specify a build environment, it will simply build by suite.
+If you do not specify a build environment, it will simply build by suite, depending on your schroot/sbuild config.
