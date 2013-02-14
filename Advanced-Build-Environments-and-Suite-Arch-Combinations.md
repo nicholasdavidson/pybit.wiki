@@ -1,4 +1,4 @@
-Advanced Build Environments and Suite/Arch Combinations..
+Advanced Build Environments and Suite/Arch Combinations
 
 On the Software Suites page, enter the name of a software suite, to add it to the database. Examples of suites include 'development' or 'chickpea'. One example of when you would need to add something to this list, is if you make a new release branch.
 
