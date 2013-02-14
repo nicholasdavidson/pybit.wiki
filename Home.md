@@ -17,6 +17,8 @@ Welcome to the pybit wiki!
 
 pybit packages are now available in [Debian](http://packages.debian.org/pybit)
 
+Our fancy new website is [Here] (http://nicholasdavidson.github.com/pybit/)
+
 For support:
 
 IRC - #pybit on irc.oftc.net irc://irc.oftc.net/pybit
