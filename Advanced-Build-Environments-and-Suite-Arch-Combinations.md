@@ -6,6 +6,4 @@ Also on this page, you can define Suite/Architectures relationships, allowing yo
 
 On the  Build Environments page, enter the name of a build environment to add it to the database. Examples of such environments include 'squeeze' and 'wheezy'.
 
-Also on this page, you can define Build Environment / Suite Arch relationships. Select an existing suitearch (see above) and build environment to create a mapping between them, i.e build 'development/i386' on 'squeeze'.
-
-If you do not specify a build environment, it will simply build by suite, depending on your schroot/sbuild config.
+Also on this page, you can define Build Environment / Suite Arch relationships, allowing you to manage the supported build environment and architecture combinations for each suite. For example, you could create mappings for the 'development/i386' suite arch (see above) and both 'squeeze' and 'wheezy', this would allow you to build the packages for the same suite on multiple build environments. If you do not specify a build environment, it will simply build by suite, depending on your schroot/sbuild config.
