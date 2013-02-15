@@ -17,9 +17,9 @@ Each directory which the watcher will monitor becomes a section in the config fi
 }
 ```
 
-```repobase``` is the absolute path to the repository.
+**repobase** is the absolute path to the repository.
 
-```rule``` specifies the reprepro rule that will be run by the watcher when it detects a changes file.
+**rule** specifies the reprepro rule that will be run by the watcher when it detects a changes file.
 
 The amount of time to wait after detecting a changes file and before running the rule, this is a cludge to fix races because certain upload utilitys (dput) upload then mess with the uploaded files.
 ```json
