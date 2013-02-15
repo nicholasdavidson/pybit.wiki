@@ -7,12 +7,14 @@ To configure the watcher you need to perform several tasks, remove the configure
 Each directory which the watcher will monitor becomes a section in the config file. The absolute path to the directory where uploads will be deposited is specified as a key in the rules section. (This changed in 0.5.0, the old rule value has been dropped.)
 
 ```json
+{
 	"rules": {
 	"/absolute/path/repo/incoming" : {
 		"repobase": "/absolute/path/repo",
 		"rule" : "incoming_rule"
             }
         },
+}
 ```
 
 ```repobase``` is the absolute path to the repository.
