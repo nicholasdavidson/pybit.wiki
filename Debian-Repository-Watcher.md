@@ -2,20 +2,23 @@ Pybit-watcher provides a watcher daemon to monitor a nominated directory for for
 
 The watcher does depend on python. Also, the JSON configuration file needs to be configured before it will process uploads. 
 
-To configure the watcher you need to perform several tasks, remove the configured key at the top of the config file, set dry-run to false and set these values:
+To configure the watcher you need to perform several tasks, remove the configured key at the top of the config file and set dry-run to false.
 
-The absolute path to the repository
+Each directory which the watcher will monitor becomes a section in the config file. The absolute path to the directory where uploads will be deposited is specified as a key in the rules section. (This changed in 0.5.0, the old rule value has been dropped.)
+
 ```json
-{"repobase": "/absolute/path"}
+	"rules": {
+	"/absolute/path/repo/incoming" : {
+		"repobase": "/absolute/path/repo",
+		"rule" : "incoming_rule"
+            }
+        },
 ```
-The absolute path to the directory where uploads will be deposited
-```json
-{"path": "/absolute/path/to/incoming"}
-```
-The reprepro rule that will be run by the watcher when it detects a changes file.
-```json
-{"rule": "process-incoming"}
-```
+
+```repobase``` is the absolute path to the repository.
+
+```rule``` specifies the reprepro rule that will be run by the watcher when it detects a changes file.
+
 The amount of time to wait after detecting a changes file and before running the rule, this is a cludge to fix races because certain upload utilitys (dput) upload then mess with the uploaded files.
 ```json
 {"sleeptime": 3}
