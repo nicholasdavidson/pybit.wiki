@@ -3,7 +3,7 @@
 The detailed process of creating chroots suitable for `schroot` is covered in the `sbuild` documentation and amounts to using a tool like `debootstrap` to create a Debian build environment in a subdirectory (which may or may not be also the mountpoint of an LVM snapshot) and then configuring that chroot to have the relevant apt sources and pre-installed packages (e.g. **build-essential**, **dpkg-dev**, and **fakeroot**).
 
 When setting up new chroots using debootstrap on squeeze or older, specify the ```--variant=buildd``` option. 
->sudo debootstrap --variant=buildd squeeze /srv/chroots/squeeze-jeffrey http://ftp.uk.debian.org/debian
+>sudo debootstrap --variant=buildd squeeze /srv/chroots/squeeze http://ftp.uk.debian.org/debian
 
 For newer releases of Debian, use the sbuild tools which make using sbuild on those chroots much eaiser. See the sbuild-createchroot manpage for more information on the options, but the basic example for Debian unstable would be:
 > sudo sbuild-createchroot unstable /srv/chroot/unstable http://ftp.uk.debian.org/debian
