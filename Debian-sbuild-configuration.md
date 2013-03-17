@@ -8,6 +8,8 @@ When setting up new chroots using debootstrap on squeeze or older, specify the `
 For newer releases of Debian, use the sbuild tools which make using sbuild on those chroots much eaiser. See the sbuild-createchroot manpage for more information on the options, but the basic example for Debian unstable would be:
 > sudo sbuild-createchroot unstable /srv/chroot/unstable http://ftp.uk.debian.org/debian
 
+NOTE: If you are trying to set up a Debian chroot on Ubuntu, and this isnt working, please see issue #138 https://github.com/nicholasdavidson/pybit/issues/138
+
 If this is the first time you've setup ```sbuild```, generate a key.
 > sbuild-update --keygen
 
