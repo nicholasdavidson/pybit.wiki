@@ -16,7 +16,7 @@ Welcome to the pybit wiki!
 * [Advanced Build Environments and Suite Arch Combinations] (https://github.com/nicholasdavidson/pybit/wiki/Advanced-Build-Environments-and-Suite-Arch-Combinations)
 * [Data Dictionary] (http://nicholasdavidson.github.com/pybit/documentation/db/index.htm)
 * [ER (Schema) Diagram] (http://nicholasdavidson.github.com/pybit/documentation/db/schema.pdf)
-
+* [TODO] (https://github.com/nicholasdavidson/pybit/wiki/TODO)
 pybit packages are now available in [Debian](http://packages.debian.org/pybit)
 
 Our fancy new website is [Here] (http://nicholasdavidson.github.com/pybit/)
