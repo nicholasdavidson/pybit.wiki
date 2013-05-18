@@ -6,6 +6,9 @@
 
 ## Configuring the database
 * Create a database and user on the database server.
+
+Pybit currently only supports postgres, there are long term plans to support more database backends but for now here is a step-by-step set of instructions for deploying a postgres database on Debian/Ubuntu
+
 * Run the database install scripts - schema.sql and populate.sql
 * Edit configs/web.conf to use the appropriate values in the "db" section.
 
