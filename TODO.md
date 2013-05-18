@@ -1,7 +1,5 @@
 # BitConf 2013 :)
- 
-## TODO:
- 
+
 First off:
 * Get some food (BBQ?)
 * Discuss future and compare with competitors.
