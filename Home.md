@@ -8,6 +8,7 @@ Welcome to the pybit wiki!
 * [RabbitMQ Admin](https://github.com/nicholasdavidson/pybit/wiki/RabbitMQ-Admin)
 * [Server Setup](https://github.com/nicholasdavidson/pybit/wiki/Server-Setup)
 * [Debian Server Setup](https://github.com/nicholasdavidson/pybit/wiki/Debian-Server-Setup)
+* [OSX Server Setup] (https://github.com/nicholasdavidson/pybit/wiki/OSX-Controller-Setup)
 * [SVN Hook Setup](https://github.com/nicholasdavidson/pybit/wiki/SVN-Hook-Setup)
 * [Watcher Setup] (https://github.com/nicholasdavidson/pybit/wiki/Debian-Repository-Watcher)
 * [How to do releases] (https://github.com/nicholasdavidson/pybit/wiki/How-to-do-releases)
@@ -17,7 +18,6 @@ Welcome to the pybit wiki!
 * [Data Dictionary] (http://nicholasdavidson.github.com/pybit/documentation/db/index.htm)
 * [ER (Schema) Diagram] (http://nicholasdavidson.github.com/pybit/documentation/db/schema.pdf)
 * [TODO] (https://github.com/nicholasdavidson/pybit/wiki/TODO)
-
 pybit packages are now available in [Debian](http://packages.debian.org/pybit)
 
 Our fancy new website is [Here] (http://nicholasdavidson.github.com/pybit/)
