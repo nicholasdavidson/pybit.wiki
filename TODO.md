@@ -26,7 +26,7 @@ First off:
 * Discuss python3 compatibility - Problems more like with 3rd party stuff than our own
 * Discuss git and/or redhat support
     - Drop Squeeze support? - **confirmed**.
-    - The only debian-specific bit in web is 1 use of dpkg-compareversions.
+    - The only debian-specific bit in web is 1 use of dpkg --compare-versions.
     - If these happened, could be a big win for me.
 * Discuss django etc
   - Wins as huge db.py can go away
