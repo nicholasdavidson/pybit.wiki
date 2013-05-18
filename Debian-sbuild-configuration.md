@@ -5,6 +5,8 @@ The detailed process of creating chroots suitable for `schroot` is covered in th
 When setting up new chroots using debootstrap on squeeze or older, specify the ```--variant=buildd``` option. 
 >sudo debootstrap --variant=buildd squeeze /srv/chroots/squeeze http://ftp.uk.debian.org/debian
 
+**NOTE: We no longer support squeeze**.
+
 For newer releases of Debian, use the sbuild tools which make using sbuild on those chroots much eaiser. See the sbuild-createchroot manpage for more information on the options, but the basic example for Debian unstable would be:
 > sudo sbuild-createchroot unstable /srv/chroot/unstable http://ftp.uk.debian.org/debian
 
@@ -44,11 +46,11 @@ For example
 
 ### Using build environments
 
-The pybit build client can also handle a build-environment parameter which forms part of the name of the chroot. The typical use for this is to build packages on top of a defined build suite. e.g. for an internal suite which uses a Debian release to provide the core packages like dpkg-dev, gcc and debhelper. This allows jobs to be requested for the same source code from a non-Debian release against two different Debian releases to be used when the source code needs to be checked against an upcoming release or in preparation for a migration to a new Debian release. Such schroots would already have two apt sources - one for Debian (either a local snapshot or a full mirror) for the compiler and build tools and another for the non-Debian dependencies such as the custom user interface or other code which is expected to run on an installed Debian base. The client then needs to have one chroot for each supported combination. For a non-Debian release called foobar which contains code needing to be built in a Debian Squeeze and a Debian Wheezy environment, this would require two chroots, called foobar-squeeze and foobar-wheezy with the apt sources to match. Equally, the target repository now needs a foobar-squeeze suite and a foobar-wheezy suite so that devices can be switched from one suite to another to test migration paths.
+The pybit build client can also handle a build-environment parameter which forms part of the name of the chroot. The typical use for this is to build packages on top of a defined build suite. e.g. for an internal suite which uses a Debian release to provide the core packages like dpkg-dev, gcc and debhelper. This allows jobs to be requested for the same source code from a non-Debian release against two different Debian releases to be used when the source code needs to be checked against an upcoming release or in preparation for a migration to a new Debian release. Such schroots would already have two apt sources - one for Debian (either a local snapshot or a full mirror) for the compiler and build tools and another for the non-Debian dependencies such as the custom user interface or other code which is expected to run on an installed Debian base. The client then needs to have one chroot for each supported combination. For a non-Debian release called foobar which contains code needing to be built in a Debian Wheezy and a Debian Sid environment, this would require two chroots, called foobar-wheezy and foobar-sid with the apt sources to match. Equally, the target repository now needs a foobar-wheezy suite and a foobar-sid suite so that devices can be switched from one suite to another to test migration paths.
 
 For example 
 ```json
-{ "suites": ["development-wheezy","development-squeeze","archive-lenny"] }
+{ "suites": ["development-wheezy","development-sid","archive-squeeze"] }
 ```
 
 It is an error to specify a build environment without a suite.
@@ -64,7 +66,7 @@ There is a test script (`/usr/share/pybitclient/buildd-test.py` see #7) which ca
 ## Bind mounts
 Most sbuild chroots have some form of bind mounting of useful directories into the relevant chroots, created by editing `/etc/fstab` outside the chroots. Certain tasks may fail if the pybit buildroot directory is not visible inside the chroots; other packages may need a usable /dev and or /proc. For example:
 ```
-$ schroot -c squeeze
+$ schroot -c wheezy
 user@buildd:~$ mount
 warning: can't open /etc/mtab: No such file or directory
 ```
