@@ -4,6 +4,7 @@ Welcome to the pybit wiki!
 * [Client Setup](https://github.com/nicholasdavidson/pybit/wiki/Client-setup)
 * [Debian Client Setup](https://github.com/nicholasdavidson/pybit/wiki/Debian-clients)
 * [Debian Sbuild Configuration ](https://github.com/nicholasdavidson/pybit/wiki/Debian-sbuild-configuration)
+* [Debian Changes rebuild hook](https://github.com/nicholasdavidson/pybit/wiki/Debian-changes-rebuild)
 * [RabbitMQ Admin](https://github.com/nicholasdavidson/pybit/wiki/RabbitMQ-Admin)
 * [Server Setup](https://github.com/nicholasdavidson/pybit/wiki/Server-Setup)
 * [Debian Server Setup](https://github.com/nicholasdavidson/pybit/wiki/Debian-Server-Setup)
