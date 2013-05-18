@@ -5,14 +5,14 @@ First off:
 * Discuss future and compare with competitors.
  
 ## Immediate Tasks:
-* Remove TCL-isms
-* Move packaging to another repo (codehelp/pybit-debian). Will allow us to discuss making it self-hosting - could be very nice.
-* Make bottle/bootstrap a remote in git, rather then copying.
+* Remove TCL-isms **done**
+* Move packaging to another repo (codehelp/pybit-debian). Will allow us to discuss making it self-hosting - could be very nice. **done**
+* Make bottle/bootstrap a remote in git, rather then copying. **not relevant**
  
 ## Review:
 * Fixing crappy javascript mess.
 * Review correctness of daemon/logger implementation
-* Review usage of dbconfig-common
+* Review usage of dbconfig-common - **moved to Debian packaging**
 * Review open bugs
     - Ticket: Pybit Watcher should support multiple repository and watch paths
     - Ticket: Clients should support multiple dists.
@@ -25,7 +25,7 @@ First off:
 * Discuss if we want to support packaging for pip type install, as well as debian.
 * Discuss python3 compatibility - Problems more like with 3rd party stuff than our own
 * Discuss git and/or redhat support
-    - Drop Squeeze support?
+    - Drop Squeeze support? - **confirmed**.
     - The only debian-specific bit in web is 1 use of dpkg-compareversions.
     - If these happened, could be a big win for me.
 * Discuss django etc
