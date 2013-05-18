@@ -8,7 +8,7 @@ Discuss future and compare with competitors.
  
 Immediate Tasks:
 Remove TCL-isms
-Move packaging to another repo. Will allow us to discuss making it self-hosting - could be very nice.
+Move packaging to another repo (codehelp/pybit-debian). Will allow us to discuss making it self-hosting - could be very nice.
 Make bottle/bootstrap a remote in git, rather then copying.
  
 Review:
@@ -39,6 +39,7 @@ Discuss django etc
 	- Serialisation?
 Discuss replacement of Rabbit with 0MQ - SaltStack?
 Discuss not using apache as webserver - something like GUnicorn behind nginx should be a supported scenario.
+Discuss JSON hook to allow users to specify a pre-built chroot of the right architecture to match the build environment requested.
  
 New Features:
 Remote logging from buildclients over HTTP could be useful and easyish
