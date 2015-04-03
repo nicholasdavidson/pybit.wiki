@@ -15,6 +15,8 @@ NOTE: If you are trying to set up a Debian chroot on Ubuntu, and this isnt worki
 If this is the first time you've setup ```sbuild```, generate a key.
 > sbuild-update --keygen
 
+If you are installing inside a VM, rng-tools can help provide enough entropy to complete the key generation. https://www.howtoforge.com/helping-the-random-number-generator-to-gain-enough-entropy-with-rng-tools-debian-lenny
+
 Access the chroot with:
 > sudo schroot -u root -c unstable
 
