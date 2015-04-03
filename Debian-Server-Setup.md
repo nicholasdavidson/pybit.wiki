@@ -38,6 +38,10 @@ These common settings are part of the Debian default installation as of pybit >=
 # apache2ctl restart
 </pre>
 
+## Admin access
+
+Now change the admin access details in <code>/etc/pybit/web/web.conf</code> which allows users to configure pybit, including supported architectures, suites etc.
+
 ## Architectures and suites
 
 Specific settings will include architectures, suites and the **weight** of a particular architecture for a particular suite which indicates which architecture should take the load of Architecture: all packages and Build-Depends-Indep: target packages.
