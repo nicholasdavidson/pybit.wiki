@@ -26,6 +26,18 @@ INSERT INTO status(name) VALUES
 
 These common settings are part of the Debian default installation as of pybit >= 0.5.0.
 
+## Apache configuration
+
+<code>pybit-web</code> includes an example Apache configuration - it may not suit everyone but it can get you started with a pybit-web interface on port 80 of the localhost apache2 instance. As root:
+
+<pre>
+# cd /etc/apache2/sites-available/
+# ln -s /usr/share/pybit-web/apache_config.txt pybit.conf
+# a2dissite 000-default
+# a2ensite pybit
+# apache2ctl restart
+</pre>
+
 ## Architectures and suites
 
 Specific settings will include architectures, suites and the **weight** of a particular architecture for a particular suite which indicates which architecture should take the load of Architecture: all packages and Build-Depends-Indep: target packages.
