@@ -95,9 +95,31 @@ update-rc.d pybit-client disable
 update-rc.d pybit-client enable
 </pre>
 
-Enable your preferred clients in <code>/var/lib/pybit-client.d/</code>
+Check your preferred clients in <code>/var/lib/pybit-client.d/</code>
 <pre>
 cd /var/lib/pybit-client.d/
 sudo ln -fs /usr/lib/python2.7/dist-packages/pybitclient/debianclient.py .
 sudo ln -fs /usr/lib/python2.7/dist-packages/pybitclient/subversion.py .
 </pre>
+
+A buildd test configuration would look like:
+
+<pre>
+{
+ "count": 1,
+ "vcs_id1": "840",
+ "method_type1": "svn",
+ "suite1": "jessie",
+ "package1": "adduser",
+ "version1": "3.114",
+ "architecture1": "i386",
+ "source1": "adduser",
+ "uri1": "svn://svn.debian.org/adduser/trunk/",
+ "pkg_format1": "deb",
+ "distribution1": "debian",
+ "role1": "master",
+ "commands1": ""
+}
+</pre>
+
+Note: vcs_id refers to a real SVN revision number at the specified url which needs to also match the version number of the package that would be built at that revision. Suite then specifies the schroot to use.
