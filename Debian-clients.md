@@ -122,4 +122,4 @@ A buildd test configuration would look like:
 }
 </pre>
 
-Note: vcs_id refers to a real SVN revision number at the specified url which needs to also match the version number of the package that would be built at that revision. Suite then specifies the schroot to use.
+Note: vcs_id refers to a real SVN revision number at the specified url which needs to also match the version number of the package that would be built at that revision. Suite then specifies the schroot to use. Ensure that the architecture matches the arch of the sbuild chroot.
