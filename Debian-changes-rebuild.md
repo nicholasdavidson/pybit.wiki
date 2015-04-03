@@ -1,5 +1,7 @@
 # Rebuilding Debian packages using apt
 
+This backend is incomplete and has assumptions about the implementation - specifically, it disables [Secure Apt](https://wiki.debian.org/SecureApt) when installing dependencies, this makes this backend only suitable for local, internal, build systems where the resulting packages are not uploaded to a public repository.
+
 ## Automatic rebuilds of packages in Debian
 
 Debian posts all package changes to the debian-devel-changes mailing list: https://lists.debian.org/debian-devel-changes/
