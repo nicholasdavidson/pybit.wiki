@@ -95,3 +95,8 @@ update-rc.d pybit-client disable
 update-rc.d pybit-client enable
 </pre>
 
+If the client fails to start, this could be broken symlinks in <code>/var/lib/pybit-client.d/</code>
+<pre>
+sudo ln -fs /usr/lib/python2.7/dist-packages/pybitclient/debianclient.py .
+sudo ln -fs /usr/lib/python2.7/dist-packages/pybitclient/subversion.py .
+</pre>
